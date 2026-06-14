@@ -1,0 +1,6 @@
+{
+  "name": "Mi reto final de Matemáticas",
+  "description": "Una aplicación web interactiva y educativa para preparar el examen final de Matemáticas de 1.º de Primaria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
